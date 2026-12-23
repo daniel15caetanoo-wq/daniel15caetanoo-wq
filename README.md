@@ -6,5 +6,7 @@ Minha formação em Finanças me dá uma visão de negócio e custos que vai al�
 
 - :email: <a href= "daniel15.caetanoo@gmail.com"> Meu email<a/>
 - :page_with_curl: <a href="linkedin.com/in/daniel-josé-caetano-45716a451"> Meu Linkedin</a>
-- :telephone_receiver: (37) 99860-3857 
- 
+- :telephone_receiver: (37) 99860-3857
+ <br>
+  
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=daniel15caetanoo-wq)](https://github.com/stats-organization/github-stats-extended)
